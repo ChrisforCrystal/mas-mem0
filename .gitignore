@@ -1,0 +1,7 @@
+venv/
+*/__pycache__/
+*.pyc
+.DS_Store
+mem0_storage/
+mem0_storage_simple/
+.env
